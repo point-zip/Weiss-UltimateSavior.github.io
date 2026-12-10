@@ -4,7 +4,7 @@ Tyranor Next 围绕“识别、管理、配置、启动”四个环节组织功�
 
 ## 游戏识别
 
-应用会根据游戏目录中的典型文件和目录结构判断游戏类型，包括 Kirikiri、ONScripter、Artemis、TyranoBuilder、RPG Maker、Ren'Py、VN 和通用网页游戏。
+应用会根据游戏目录中的典型文件和目录结构判断游戏类型。完整的引擎清单、各引擎的运行方式与逐项设置说明见[引擎支持](/engines/)。
 
 ## 游戏库管理
 
@@ -12,7 +12,7 @@ Tyranor Next 围绕“识别、管理、配置、启动”四个环节组织功�
 
 ## 引擎启动
 
-`EngineLauncher` 会把扫描结果映射到对应的引擎 Activity、内置 Web 运行环境或外置 APK 模块。外置模块安装后即视为可用，主 App 不维护手动启用开关。
+`EngineLauncher` 会把扫描结果映射到对应的引擎 Activity、内置 Web 运行环境或外置 APK 模块。固定注册的外置模块安装后即视为可用；第三方 APK 运行时模块需要在引擎模块管理中手动启用。
 
 ## 配置与辅助
 

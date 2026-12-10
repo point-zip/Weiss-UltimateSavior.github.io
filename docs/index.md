@@ -18,7 +18,7 @@ hero:
 
 features:
   - title: 多引擎运行环境
-    details: 内置 Kirikiri、ONScripter、Tyrano、Artemis 运行环境，并支持 Ren'Py、RPG Maker RGSS 外置 APK 模块。
+    details: 内置 Kirikiri、ONScripter、Artemis、Siglus、FVP、System 系列等原生运行时，以及 Tyrano、RPG Maker MV/MZ 网页壳；Ren'Py、RPG Maker RGSS、Ruffle、YU-RIS 等通过外置模块运行。
   - title: 面向 Android
     details: 面向 Android 8.0 及以上设备，当前原生库提供 arm64-v8a 架构。
   - title: 游戏库工作流

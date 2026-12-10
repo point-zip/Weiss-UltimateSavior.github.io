@@ -33,6 +33,7 @@ export default defineConfig({
       { text: '首页', link: '/' },
       { text: '快速开始', link: '/guide/introduction' },
       { text: '功能特性', link: '/features/' },
+      { text: '引擎支持', link: '/engines/' },
       { text: '开发文档', link: '/development/' }
     ],
     sidebar: [
@@ -48,9 +49,61 @@ export default defineConfig({
         text: '功能特性',
         items: [
           { text: '功能概览', link: '/features/' },
-          { text: '引擎支持', link: '/features/engine-support' },
           { text: '游戏库管理', link: '/features/library-management' },
           { text: '存档与补丁', link: '/features/saves-and-patches' }
+        ]
+      },
+      {
+        text: '引擎支持',
+        items: [
+          { text: '引擎总览', link: '/engines/' },
+          { text: 'RPG Maker MV / MZ', link: '/engines/rpg-maker-mv-mz' },
+          {
+            text: '内置原生运行时',
+            items: [
+              { text: 'Kirikiri', link: '/engines/kirikiri' },
+              { text: 'ONScripter', link: '/engines/onscripter' },
+              { text: 'Artemis', link: '/engines/artemis' },
+              { text: 'Siglus', link: '/engines/siglus' },
+              { text: 'RealLive / AVG32 / UK2', link: '/engines/framebuffer' },
+              { text: 'FVP', link: '/engines/fvp' },
+              { text: 'Ethornell / BGI', link: '/engines/ethornell' },
+              { text: 'CMVS', link: '/engines/cmvs' },
+              { text: 'System35', link: '/engines/system35' },
+              { text: 'System4', link: '/engines/system4' },
+              { text: 'SystemNNN', link: '/engines/systemnnn' },
+              { text: 'SoftPAL', link: '/engines/softpal' }
+            ]
+          },
+          {
+            text: '内置网页壳',
+            items: [
+              { text: 'TyranoBuilder / VN / WebOther', link: '/engines/tyrano-vn-webother' }
+            ]
+          },
+          {
+            text: '外置 APK 引擎模块',
+            items: [
+              { text: 'RPG Maker RGSS', link: '/engines/rpg-maker-rgss' },
+              { text: 'EasyRPG', link: '/engines/easyrpg' },
+              { text: "Ren'Py", link: '/engines/renpy' },
+              { text: 'Ruffle', link: '/engines/ruffle' },
+              { text: 'YU-RIS', link: '/engines/yuris' },
+              { text: 'MAGES.', link: '/engines/impacto' },
+              { text: 'ShiinaRio', link: '/engines/shiinai-rio' },
+              { text: 'AGE', link: '/engines/age' },
+              { text: 'Godot 3 / 4', link: '/engines/godot' }
+            ]
+          },
+          {
+            text: '模拟器与手动添加',
+            items: [
+              { text: 'Winlator', link: '/engines/winlator' },
+              { text: 'PSP', link: '/engines/psp' },
+              { text: 'Nintendo Switch', link: '/engines/switch' },
+              { text: 'Android（手动添加）', link: '/engines/android' }
+            ]
+          }
         ]
       },
       {
