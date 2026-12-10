@@ -57,7 +57,6 @@ export default defineConfig({
         text: '引擎支持',
         items: [
           { text: '引擎总览', link: '/engines/' },
-          { text: 'RPG Maker MV / MZ', link: '/engines/rpg-maker-mv-mz' },
           {
             text: '内置原生运行时',
             items: [
@@ -78,6 +77,7 @@ export default defineConfig({
           {
             text: '内置网页壳',
             items: [
+              { text: 'RPG Maker MV / MZ', link: '/engines/rpg-maker-mv-mz' },
               { text: 'TyranoBuilder / VN / WebOther', link: '/engines/tyrano-vn-webother' }
             ]
           },
